@@ -1,0 +1,19 @@
+{
+  "name": "hadouken-easter-egg",
+  "version": "1.0.0",
+  "description": "Easter egg de Hadouken por teclado para apps React.",
+  "type": "module",
+  "main": "./index.js",
+  "files": [
+    "index.js",
+    "HadoukenEasterEgg.jsx",
+    "loadSpriteAnimation.js",
+    "useHadoukenCommand.js",
+    "sprites.js",
+    "assets"
+  ],
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "license": "MIT"
+}
