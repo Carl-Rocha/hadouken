@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useEffect, useRef, useState } from "react";
+import React, { useCallback, useEffect, useRef, useState } from "react";
 import useHadoukenCommand from "./useHadoukenCommand";
 import loadSpriteAnimation from "./loadSpriteAnimation";
 import {

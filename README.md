@@ -1,5 +1,9 @@
 # Hadouken Easter Egg
 
+[Experimente a demo](https://carl-rocha.github.io/hadouken/) pelo teclado ou pelo botão, inclusive no celular.
+
+Para rodar localmente: `npm ci` e `npm run dev`. O comando `npm run build` gera a demo em `dist`. A publicação no GitHub Pages acontece automaticamente a cada alteração na branch `main`, pelo workflow `.github/workflows/pages.yml`.
+
 Easter egg de teclado para React. O jogador faz ↓ → e um soco, e um personagem solta um Hadouken que atravessa a tela.
 
 Inclui 13 PNGs do Ryu em `assets/frames`, configurados em `assets/animation.json`. Sem frames válidos, o componente usa a animação em pixel art inclusa no código. Para usar outra arte, substitua os PNGs e atualize o JSON.
@@ -48,4 +52,3 @@ Cada comando toca a animação inteira. Soltar de novo enfileira outro golpe. O 
 `duration` é em milissegundos. `scale` multiplica a largura e a altura. Os arquivos precisam estar em `assets/frames` com o mesmo nome citado em `file`.
 
 A licença MIT se aplica ao código e à pixel art original. Os PNGs do Ryu são arte de terceiros do jogo e não estão cobertos pela licença MIT.
-
